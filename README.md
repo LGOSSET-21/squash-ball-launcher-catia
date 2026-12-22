@@ -84,7 +84,7 @@ The risk analysis (pp. 43–44) considers moving parts, stored spring energy, cr
 
 ## Team and personal contribution
 
-**Team:** Louis Gosset, Joseph Belamich, Guillaume Saint-Pierre and Ethan Poullain.
+**Team:** Louis Gosset, [Joseph Belamich (@Josephblm)](https://github.com/Josephblm), Guillaume Saint-Pierre and Ethan Poullain.
 
 **My contribution — Louis Gosset:** I contributed to the mechanical concept and detailed design, CATIA 3D modelling, 2D engineering drawings, analytical calculations, material selection, risk analysis and preparation of the report in LaTeX.
 
